@@ -3,22 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Zhuxin Zhang — M.Eng. Candidate in Naval Architecture and Ocean Engineering at Sun Yat-sen University. Researcher in intelligent control and deep reinforcement learning for autonomous marine systems.">
+<meta name="description" content="Zhuxin Zhang, robotics researcher interested in robot learning, vision-language-action models, and reinforcement learning for manipulation.">
 <title>Zhuxin Zhang — Personal Homepage</title>
+<link rel="canonical" href="https://zhuxinzhang.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zhuxin Zhang">
+<meta property="og:title" content="Zhuxin Zhang — Personal Homepage">
+<meta property="og:description" content="Robotics researcher interested in robot learning, vision-language-action models, and reinforcement learning for manipulation.">
+<meta property="og:url" content="https://zhuxinzhang.github.io/">
+<meta property="og:image" content="https://zhuxinzhang.github.io/assets/social-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zhuxin Zhang, Robotics Researcher; robot learning, VLA models, and reinforcement learning.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zhuxin Zhang — Personal Homepage">
+<meta name="twitter:description" content="Robotics researcher interested in robot learning, vision-language-action models, and reinforcement learning for manipulation.">
+<meta name="twitter:image" content="https://zhuxinzhang.github.io/assets/social-preview.jpg">
+<meta name="twitter:image:alt" content="Zhuxin Zhang, Robotics Researcher; robot learning, VLA models, and reinforcement learning.">
 <style>
 /* ===== Reset & Variables ===== */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --primary:#1a365d;
-  --primary-light:#2c5282;
-  --accent:#b8860b;
-  --accent-light:#d4a853;
-  --bg:#f7f9fc;
+  --primary:#2457a0;
+  --primary-light:#3068b5;
+  --accent:#6489bb;
+  --accent-light:#cad7e8;
+  --bg:#e8f1fc;
   --card:#ffffff;
-  --text:#2d3748;
-  --text-secondary:#5a6c7d;
-  --text-muted:#8899aa;
-  --border:#e2e8f0;
+  --text:#181c22;
+  --text-secondary:#40454c;
+  --text-muted:#535962;
+  --border:#cad7e8;
+  --hero-bg:#d9e8fb;
+  --hero-text:var(--text);
+  --button-text:#ffffff;
+  --interactive-bg:rgba(36,87,160,.08);
+  --footer-bg:#d9e8fb;
+  --footer-text:#40454c;
+  --footer-link:#2457a0;
+  --badge-first-bg:#edf4f1;
+  --badge-first-text:#366352;
+  --badge-oral-bg:#edf0fa;
+  --badge-oral-text:#465a88;
+  --nav-bg:rgba(255,255,255,.94);
+  --nav-menu-bg:rgba(255,255,255,.98);
   --shadow:0 1px 3px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.04);
   --shadow-md:0 4px 6px rgba(0,0,0,.05),0 2px 4px rgba(0,0,0,.04);
   --shadow-lg:0 10px 25px rgba(0,0,0,.06),0 4px 10px rgba(0,0,0,.03);
@@ -37,37 +66,37 @@ body{
   line-height:1.7;
   -webkit-font-smoothing:antialiased;
 }
+a:focus-visible,button:focus-visible{outline:3px solid var(--primary-light);outline-offset:4px}
+::selection{background:var(--primary);color:var(--button-text)}
 
 /* ===== Dark Theme ===== */
 [data-theme="dark"]{
-  --primary:#90b4d6;
-  --primary-light:#b0cde8;
-  --accent:#d4a853;
-  --accent-light:#e0c878;
-  --bg:#0f172a;
-  --card:#1e293b;
-  --text:#e2e8f0;
-  --text-secondary:#94a3b8;
-  --text-muted:#64748b;
-  --border:#334155;
+  --primary:#9bc5ff;
+  --primary-light:#bdd9ff;
+  --accent:#a3afbf;
+  --accent-light:#3d4654;
+  --bg:#1b1d21;
+  --card:#26292f;
+  --text:#e9edf3;
+  --text-secondary:#c0c9d6;
+  --text-muted:#a6b2c3;
+  --border:#3d4654;
+  --hero-bg:#1c355c;
+  --button-text:#142b49;
+  --interactive-bg:rgba(155,197,255,.12);
+  --footer-bg:#16181c;
+  --footer-text:#c0c9d6;
+  --footer-link:#bdd9ff;
+  --badge-first-bg:#243b32;
+  --badge-first-text:#b6d9ca;
+  --badge-oral-bg:#293244;
+  --badge-oral-text:#c0cbeb;
+  --nav-bg:rgba(27,29,33,.94);
+  --nav-menu-bg:rgba(27,29,33,.98);
   --shadow:0 1px 3px rgba(0,0,0,.2),0 1px 2px rgba(0,0,0,.15);
   --shadow-md:0 4px 6px rgba(0,0,0,.25),0 2px 4px rgba(0,0,0,.2);
   --shadow-lg:0 10px 25px rgba(0,0,0,.3),0 4px 10px rgba(0,0,0,.2);
 }
-[data-theme="dark"] .nav{background:rgba(15,23,42,.88)}
-[data-theme="dark"] .hero{background:linear-gradient(135deg, #0f172a 0%, #1e293b 40%, #0f172a 100%)}
-[data-theme="dark"] .pub-item[data-type="journal"]{border-left-color:var(--accent)}
-[data-theme="dark"] .badge--q1{background:#3b1708;color:#fdba74}
-[data-theme="dark"] .badge--q2{background:#052e16;color:#86efac}
-[data-theme="dark"] .badge--if{background:#0c1929;color:#93c5fd}
-[data-theme="dark"] .badge--first{background:#2d1f04;color:#fde68a}
-[data-theme="dark"] .badge--oral{background:#2d0a20;color:#f9a8d4}
-[data-theme="dark"] .nav-links a:hover,[data-theme="dark"] .nav-links a.active{background:rgba(144,180,214,.12)}
-[data-theme="dark"] .proj-tech span{background:var(--bg)}
-[data-theme="dark"] .edu-card .period{background:var(--bg)}
-[data-theme="dark"] .tag{background:var(--card)}
-[data-theme="dark"] .pub-filter{background:var(--card)}
-[data-theme="dark"] .back-to-top{background:var(--primary-light);color:var(--bg)}
 
 /* ===== Theme Toggle ===== */
 .theme-toggle{
@@ -84,7 +113,7 @@ body{
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:100;
   height:var(--nav-height);
-  background:rgba(255,255,255,.88);
+  background:var(--nav-bg);
   backdrop-filter:blur(12px);
   -webkit-backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);
@@ -96,7 +125,7 @@ body{
   display:flex;align-items:center;justify-content:space-between;
   height:100%;padding:0 20px;
 }
-.nav-brand{font-weight:700;font-size:1.05rem;color:var(--primary);flex-shrink:0}
+.nav-brand{font-weight:700;font-size:1.05rem;color:var(--text);flex-shrink:0}
 .nav-links{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
 .nav-links a{
   text-decoration:none;color:var(--text-secondary);
@@ -104,15 +133,18 @@ body{
   padding:6px 14px;border-radius:6px;
   transition:all .2s;
 }
-.nav-links a:hover,.nav-links a.active{color:var(--primary);background:rgba(26,54,93,.06)}
-.nav-mobile-btn{display:none;background:none;border:none;cursor:pointer;padding:4px}
-.nav-mobile-btn span{display:block;width:22px;height:2px;background:var(--primary);margin:5px 0;transition:.3s;border-radius:1px}
+.nav-links a:hover,.nav-links a.active{color:var(--primary);background:var(--interactive-bg)}
+.nav-mobile-btn{display:none;background:none;border:none;cursor:pointer;padding:0;width:44px;height:44px;flex-shrink:0}
+.nav-mobile-btn span{display:block;width:22px;height:2px;background:var(--primary);transition:transform .2s,opacity .2s;border-radius:1px;flex-shrink:0}
+.nav-mobile-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-mobile-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-mobile-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* ===== Layout ===== */
 .container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
 .section{padding:64px 0}
 .section-title{
-  font-size:1.5rem;font-weight:700;color:var(--primary);
+  font-size:1.5rem;font-weight:700;color:var(--text);
   margin-bottom:32px;padding-bottom:12px;
   border-bottom:2px solid var(--accent-light);
   display:flex;align-items:center;gap:10px;
@@ -124,16 +156,16 @@ body{
 
 /* ===== Hero ===== */
 .hero{
-  padding:calc(var(--nav-height) + 60px) 0 48px;
-  background:linear-gradient(135deg, #1a365d 0%, #1e4976 40%, #1a365d 100%);
-  color:#fff;text-align:center;
+  padding:calc(var(--nav-height) + 36px) 0 36px;
+  background:var(--hero-bg);
+  color:var(--hero-text);text-align:center;
 }
 .hero-inner{max-width:var(--max-width);margin:0 auto;padding:0 20px}
 .hero-photo{
   width:130px;height:130px;border-radius:50%;object-fit:cover;
   border:4px solid rgba(255,255,255,.3);
   box-shadow:0 8px 30px rgba(0,0,0,.25);
-  margin-bottom:24px;
+  margin-bottom:16px;
   background:rgba(255,255,255,.1);
 }
 .hero-photo-placeholder{
@@ -146,18 +178,20 @@ body{
   background:rgba(255,255,255,.12);
   color:rgba(255,255,255,.7);
 }
-.hero h1{font-size:2.4rem;font-weight:800;letter-spacing:.02em;margin-bottom:6px}
+.hero h1{font-size:2.4rem;font-weight:800;line-height:1.35;letter-spacing:0;margin-bottom:6px}
 .hero .subtitle{font-size:1.1rem;font-weight:400;opacity:.85;margin-bottom:4px}
-.hero .affiliation{font-size:.95rem;opacity:.7;margin-bottom:20px}
+.hero-role{font-size:1.15rem;font-weight:600;margin:8px 0}
+.hero-focus{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;max-width:640px;margin:0 auto 10px;font-size:.95rem;color:var(--text-secondary);line-height:1.5}
+.hero .affiliation{font-size:.85rem;color:var(--text-secondary);margin-bottom:18px}
 .hero-links{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 .hero-links a{
   display:inline-flex;align-items:center;gap:6px;
-  color:#fff;text-decoration:none;
+  color:var(--text);text-decoration:none;background:var(--card);
   padding:8px 18px;border-radius:20px;
-  border:1px solid rgba(255,255,255,.25);
+  border:1px solid var(--border);
   font-size:.9rem;transition:all .25s;
 }
-.hero-links a:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
+.hero-links a:hover{background:var(--interactive-bg);border-color:var(--primary-light)}
 
 /* ===== About ===== */
 .about-text{font-size:1rem;color:var(--text);text-align:justify}
@@ -174,8 +208,8 @@ body{
 }
 .edu-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
 .edu-card .edu-body{display:flex;align-items:flex-start;gap:20px}
-.edu-card .edu-logo{width:80px;height:80px;border-radius:12px;object-fit:contain;flex-shrink:0;background:var(--bg);padding:4px}
-.edu-card .school{font-size:1.1rem;font-weight:700;color:var(--primary);margin-bottom:4px}
+.edu-card .edu-logo{width:80px;height:80px;border-radius:12px;object-fit:contain;flex-shrink:0;background:transparent;padding:4px}
+.edu-card .school{font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:4px}
 .edu-card .degree{font-size:.95rem;color:var(--text-secondary);margin-bottom:6px}
 .edu-card .period{font-size:.85rem;color:var(--text-muted);display:inline-block;background:var(--bg);padding:2px 12px;border-radius:12px;margin-bottom:10px}
 .edu-card .detail{font-size:.88rem;color:var(--text-secondary);line-height:1.6}
@@ -190,6 +224,7 @@ body{
   transition:all .2s;
 }
 .tag:hover{border-color:var(--primary-light);color:var(--primary);box-shadow:var(--shadow)}
+.research-background{margin-top:16px;font-size:.9rem;color:var(--text-secondary)}
 
 /* ===== Publications ===== */
 .pub-filters{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
@@ -200,8 +235,11 @@ body{
   color:var(--text-secondary);transition:all .2s;
 }
 .pub-filter:hover{border-color:var(--primary-light);color:var(--primary)}
-.pub-filter.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.pub-filter.active{background:var(--primary);color:var(--button-text);border-color:var(--primary)}
 .pub-list{list-style:none;display:grid;gap:16px}
+.pub-group-title{font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:16px}
+.pub-group-title--review{margin-top:36px}
+.research-group-title{font-size:1.1rem;font-weight:700;color:var(--text);margin-bottom:16px}
 .pub-item{
   background:var(--card);border-radius:var(--radius-lg);
   padding:22px 28px;box-shadow:var(--shadow);
@@ -212,28 +250,31 @@ body{
 .pub-item[data-type="journal"]{border-left-color:var(--accent)}
 .pub-item[data-type="conference"]{border-left-color:var(--primary-light)}
 .pub-item.hidden{display:none}
+.pub-item--illustrated{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:center}
+.pub-content{min-width:0}
+.pub-figure{margin:0}
+.pub-figure a{display:block;border-radius:4px;overflow:hidden;cursor:zoom-in}
+.pub-figure img{display:block;width:100%;height:auto;background:#fff}
 .pub-number{font-size:.8rem;color:var(--text-muted);font-weight:600;margin-bottom:4px}
-.pub-title{font-size:1.02rem;font-weight:700;color:var(--primary);margin-bottom:6px;line-height:1.5}
+.pub-title{font-size:1.02rem;font-weight:700;color:var(--text);margin-bottom:6px;line-height:1.5}
 .pub-link-btn{
   display:inline-block;padding:2px 10px;border-radius:12px;
   font-size:.75rem;font-weight:600;
-  background:var(--primary);color:#fff;
+  background:var(--primary);color:var(--button-text);
   text-decoration:none;transition:all .2s;
 }
 .pub-link-btn:hover{background:var(--primary-light)}
 .pub-authors{font-size:.88rem;color:var(--text-secondary);margin-bottom:6px}
-.pub-authors .me{font-weight:700;color:var(--primary);text-decoration:underline;text-decoration-color:var(--accent-light);text-underline-offset:3px}
+.pub-authors .me{font-weight:700;color:var(--text);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 .pub-venue{font-size:.85rem;color:var(--text-secondary);margin-bottom:8px;font-style:italic}
 .pub-badges{display:flex;gap:8px;flex-wrap:wrap}
 .badge{
   display:inline-block;padding:2px 10px;border-radius:12px;
   font-size:.75rem;font-weight:600;line-height:1.6;
 }
-.badge--q1{background:#fff7ed;color:#c2410c}
-.badge--q2{background:#f0fdf4;color:#166534}
-.badge--if{background:#eff6ff;color:#1e40af}
-.badge--first{background:#fefce8;color:#a16207}
-.badge--oral{background:#fdf2f8;color:#9d174d}
+.badge--review{background:var(--bg);color:var(--text-secondary);border:1px solid var(--border)}
+.badge--first{background:var(--badge-first-bg);color:var(--badge-first-text)}
+.badge--oral{background:var(--badge-oral-bg);color:var(--badge-oral-text)}
 
 /* ===== Projects ===== */
 .proj-grid{display:grid;grid-template-columns:1fr;gap:20px}
@@ -244,7 +285,11 @@ body{
   display:flex;flex-direction:column;
 }
 .proj-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px)}
-.proj-name{font-size:1.05rem;font-weight:700;color:var(--primary);margin-bottom:8px}
+.proj-card--illustrated{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:center}
+.proj-content{min-width:0}
+.proj-photo{display:block;border-radius:4px;overflow:hidden;cursor:zoom-in}
+.proj-photo img{display:block;width:100%;height:auto}
+.proj-name{font-size:1.05rem;font-weight:700;color:var(--text);margin-bottom:8px}
 .proj-desc{font-size:.88rem;color:var(--text-secondary);line-height:1.65;flex:1}
 .proj-tech{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .proj-tech span{
@@ -254,15 +299,12 @@ body{
 }
 
 /* ===== Skills ===== */
-.skills-grid{display:grid;grid-template-columns:1fr;gap:16px}
-.skill-cat{
-  background:var(--card);border-radius:var(--radius-lg);
-  padding:24px 28px;box-shadow:var(--shadow);
-}
-.skill-cat h3{font-size:1rem;font-weight:700;color:var(--primary);margin-bottom:14px;display:flex;align-items:center;gap:8px}
-.skill-desc{
-  font-size:.9rem;color:var(--text-secondary);line-height:1.75;
-}
+.skills-list{margin:0}
+.skill-row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:8px 24px;padding:14px 0;border-bottom:1px solid var(--border)}
+.skill-row:first-child{padding-top:0}
+.skill-row:last-child{padding-bottom:0;border-bottom:0}
+.skill-row dt{font-size:.9rem;font-weight:600;color:var(--text)}
+.skill-row dd{margin:0;font-size:.9rem;color:var(--text-secondary);line-height:1.65}
 
 /* ===== Awards ===== */
 .award-list{list-style:none;display:grid;gap:12px}
@@ -280,44 +322,54 @@ body{
 /* ===== Footer ===== */
 .footer{
   text-align:center;padding:40px 20px;
-  background:var(--primary);color:rgba(255,255,255,.65);
+  background:var(--footer-bg);color:var(--footer-text);
   font-size:.85rem;
 }
-.footer strong{color:rgba(255,255,255,.9)}
-.footer a{color:var(--accent-light);text-decoration:none}
+.footer strong{color:var(--hero-text)}
+.footer a{color:var(--footer-link);text-decoration:none}
 .footer a:hover{text-decoration:underline}
+.analytics-privacy{margin:12px auto 0;max-width:640px;font-size:.85rem}
+.analytics-privacy summary{cursor:pointer;color:var(--footer-link)}
+.analytics-privacy summary:focus-visible{outline:3px solid var(--primary-light);outline-offset:4px}
+.analytics-privacy p{margin-top:8px}
+.analytics-privacy label{display:inline-flex;align-items:center;gap:8px;margin-top:8px;cursor:pointer}
+.analytics-privacy input{accent-color:var(--primary)}
 
 /* ===== Back to Top ===== */
 .back-to-top{
   position:fixed;bottom:30px;right:30px;z-index:99;
   width:42px;height:42px;border-radius:50%;
-  background:var(--primary);color:#fff;border:none;
+  background:var(--primary);color:var(--button-text);border:none;
   cursor:pointer;font-size:1.2rem;
   box-shadow:var(--shadow-md);
   opacity:0;transform:translateY(12px);
-  pointer-events:none;transition:all .3s;
+  pointer-events:none;visibility:hidden;transition:all .3s;
 }
-.back-to-top.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.back-to-top.visible{opacity:1;transform:translateY(0);pointer-events:auto;visibility:visible}
 .back-to-top:hover{background:var(--primary-light)}
 
 /* ===== Responsive ===== */
 @media(max-width:768px){
   .hero h1{font-size:1.8rem}
   .hero .subtitle{font-size:.95rem}
+  .hero-role{font-size:1.05rem}
+  .hero-focus{font-size:.85rem;gap:4px 12px}
   .section{padding:48px 0}
   .section-title{font-size:1.3rem}
   .edu-grid{grid-template-columns:1fr}
   .proj-grid{gap:16px}
   .nav-links{display:none}
-  .nav-mobile-btn{display:block}
+  .nav-mobile-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
   .nav-links.open{
     display:flex;flex-direction:column;
     position:absolute;top:var(--nav-height);left:0;right:0;
-    background:rgba(255,255,255,.96);
+    background:var(--nav-menu-bg);
     backdrop-filter:blur(12px);
     border-bottom:1px solid var(--border);
     padding:12px 20px;box-shadow:var(--shadow-md);
+    max-height:calc(100vh - var(--nav-height));max-height:calc(100dvh - var(--nav-height));overflow-y:auto;
   }
+  .nav-links a{display:block;min-height:44px;padding:10px 14px}
   .pub-item{padding:16px 20px}
 }
 
@@ -330,13 +382,21 @@ body{
   .pub-filter{padding:4px 14px;font-size:.8rem}
 }
 
+@media(max-width:640px){
+  .pub-item--illustrated{grid-template-columns:minmax(0,1fr);gap:16px}
+  .pub-figure{order:2;width:100%;max-width:420px}
+  .proj-card--illustrated{grid-template-columns:minmax(0,1fr);gap:20px}
+  .proj-photo{order:2;width:100%;max-width:420px}
+  .skill-row{grid-template-columns:minmax(0,1fr);gap:6px}
+}
+
 /* ===== Print ===== */
 @media print{
   .nav,.back-to-top,.pub-filters{display:none!important}
   .hero{background:#fff!important;color:var(--text)!important;padding:20px 0}
   .hero a{color:var(--primary)!important}
   .section{padding:20px 0;page-break-inside:avoid}
-  .card,.pub-item,.edu-card,.proj-card,.skill-cat,.award-item{box-shadow:none!important;border:1px solid #ddd!important}
+  .card,.pub-item,.edu-card,.proj-card,.award-item{box-shadow:none!important;border:1px solid #ddd!important}
   body{font-size:12px}
 }
 </style>
@@ -350,14 +410,14 @@ body{
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#education">Education</a></li>
-      <li><a href="#experience">Experience</a></li>
+      <li><a href="#experience">Work Experience</a></li>
       <li><a href="#ongoing">Research</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#projects">Projects</a></li>
     </ul>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
-    <button class="nav-mobile-btn" id="navMobileBtn" aria-label="Menu">
-      <span></span><span></span><span></span>
+    <button class="nav-mobile-btn" id="navMobileBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
     </button>
   </div>
 </nav>
@@ -369,6 +429,9 @@ body{
     <img class="hero-photo" src="assets/photo.jpg" alt="Zhuxin Zhang">
     <h1>張祝欣</h1>
     <p class="subtitle">Zhuxin Zhang</p>
+    <p class="hero-role">Robotics Researcher</p>
+    <p class="hero-focus"><span>Robot Learning</span><span>VLA Models</span><span>Reinforcement Learning</span></p>
+    <p class="affiliation">Currently at PaXini Tech</p>
     <div class="hero-links">
       <a href="https://github.com/ZhuxinZhang" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -388,16 +451,10 @@ body{
     <h2 class="section-title">About Me</h2>
     <div class="about-text">
       <p>
-        I am Zhuxin Zhang. I received my M.Eng. in Naval Architecture and Ocean Engineering from <strong>Sun Yat-sen University</strong> (2026) and my B.Eng. in Automotive Service Engineering from <strong>Shenzhen Technology University</strong> (2023). I currently work as a <strong>Embodied AI Data and Algorithm Engineer</strong> at PaXini Tech Shenzhen Co., Ltd.
+        My research interests center on <strong>how robots can learn reliable manipulation policies from demonstrations and improve them through reinforcement learning</strong>. For doctoral research, I am interested in <strong>Vision-Language-Action (VLA) models</strong> that connect visual perception, geometric reasoning, and long-horizon decision-making, particularly for articulated objects.
       </p>
       <p>
-        My current research focuses on <strong>Vision-Language-Action (VLA) models</strong> and <strong>reinforcement learning for robot manipulation</strong>. I work on reproducing state-of-the-art VLA algorithms, benchmarking them in simulation, and applying reinforcement learning for post-training policy fine-tuning with real-world robot data. I am also exploring articulation-aware VLA and articulation-enhanced world models to improve geometric reasoning and long-horizon planning for manipulation tasks.
-      </p>
-      <p>
-        During my graduate studies, my research centered on <strong>intelligent control and deep reinforcement learning (DRL) for marine robotic systems</strong>. I have published multiple peer-reviewed papers in top JCR Q1/Q2 journals including <em>Ocean Engineering</em>, <em>ISA Transactions</em>, and <em>Ships and Offshore Structures</em>, with three first-author journal articles and two first-author oral presentation papers accepted at the IFAC CAMS 2025 conference, accumulating comprehensive end-to-end experience in academic manuscript drafting, revision, and response to reviewers.
-      </p>
-      <p>
-        Beyond theoretical research, I possess extensive hands-on engineering expertise in <strong>autonomous robot full-stack development</strong>. I independently built a Gymnasium-based reinforcement learning simulation platform for USV path-following and obstacle avoidance, and led a team to develop physical prototypes including a dual-propeller underactuated USV and a ROS-based differential-drive AGV, covering the entire workflow from mechanical modeling, embedded hardware integration, and sensor calibration to control algorithm design and real-machine debugging. I further refined my engineering skills through an internship at a Shenzhen-based intelligent equipment company, where I optimized AGV control performance and compiled standardized technical documentation.
+        I received my M.Eng. in Naval Architecture and Ocean Engineering from <strong>Sun Yat-sen University</strong> (2026), where I studied <strong>reinforcement learning and control for USV path-following and obstacle avoidance</strong>. My research addressed disturbances and observation noise, resulting in two published first-author journal articles and two first-author conference papers presented orally at IFAC CAMS 2025. I built a Gymnasium-based simulation platform and led the development of USV and ROS-based AGV prototypes. This work provides a foundation in policy learning, control, simulation, and physical robot testing for my proposed doctoral research.
       </p>
     </div>
   </div>
@@ -410,11 +467,11 @@ body{
     <div class="edu-grid">
       <div class="edu-card">
         <div class="edu-body">
-          <img class="edu-logo" src="assets/sysu.jpg" alt="SYSU">
+          <img class="edu-logo" src="assets/sysu-transparent.png" alt="SYSU">
           <div>
             <div class="school">Sun Yat-sen University</div>
             <div class="degree">M.Eng. in Naval Architecture and Ocean Engineering</div>
-            <span class="period">2023.09 — 2026.06</span>
+            <span class="period">Sep 2023 &ndash; Jun 2026</span>
             <div class="detail">
               Research on intelligent control and deep reinforcement learning for marine robotic systems.
             </div>
@@ -423,11 +480,11 @@ body{
       </div>
       <div class="edu-card">
         <div class="edu-body">
-          <img class="edu-logo" src="assets/sztu.png" alt="SZTU">
+          <img class="edu-logo" src="assets/sztu-transparent.png" alt="SZTU">
           <div>
             <div class="school">Shenzhen Technology University</div>
             <div class="degree">B.Eng. in Automotive Service Engineering</div>
-            <span class="period">2019.09 — 2023.06</span>
+            <span class="period">Sep 2019 &ndash; Jun 2023</span>
           </div>
         </div>
       </div>
@@ -435,29 +492,28 @@ body{
   </div>
 </section>
 
-<!-- Experience -->
+<!-- Work Experience -->
 <section class="section" id="experience">
   <div class="container">
-    <h2 class="section-title">Experience</h2>
+    <h2 class="section-title">Work Experience</h2>
     <div class="edu-grid">
-      <div class="edu-card" style="border-left-color:var(--blue)">
+      <div class="edu-card" style="border-left-color:var(--primary-light)">
         <div>
           <div class="school">PaXini Tech Shenzhen Co., Ltd.</div>
           <div class="degree">Embodied AI Data and Algorithm Engineer</div>
-          <span class="period">2026.09 — Present</span>
+          <span class="period">Sep 2026 &ndash; Present</span>
           <div class="detail">
-            Collected robot demonstrations for π0.5 post-training and iteratively refined the data collection strategy based on the model’s inference performance.
+            Collect robot demonstrations for π0.5 post-training and use model inference feedback to iteratively refine the demonstration collection strategy.
           </div>
         </div>
-    </div>
-    <div class="edu-grid">
+      </div>
       <div class="edu-card" style="border-left-color:var(--primary-light)">
         <div>
           <div class="school">Shenzhen Intelligent Magic Cube Robotics Co., Ltd.</div>
           <div class="degree">VLA Algorithm Engineer</div>
-          <span class="period">2026.07 — 2026.08</span>
+          <span class="period">Jul 2026 &ndash; Aug 2026</span>
           <div class="detail">
-            Collected and processed multimodal robot demonstration data and supported VLA model training and evaluation for manipulation tasks.
+            Collected and processed multimodal robot demonstrations for manipulation tasks, supporting the training and evaluation of Vision-Language-Action (VLA) models.
           </div>
         </div>
       </div>
@@ -465,9 +521,9 @@ body{
         <div>
           <div class="school">SRED Security &amp; Surveillance Technology Co., Ltd.</div>
           <div class="degree">ROS Development Engineer (Intern)</div>
-          <span class="period">2022.04 — 2022.07</span>
+          <span class="period">Apr 2022 &ndash; Jul 2022</span>
           <div class="detail">
-            Optimized AGV control performance and compiled standardized technical documentation for autonomous ground vehicle systems.
+            Worked on motion-control optimization for autonomous ground vehicles (AGVs) and prepared standardized technical documentation for these systems.
           </div>
         </div>
       </div>
@@ -480,49 +536,45 @@ body{
   <div class="container">
     <h2 class="section-title">Research Interests</h2>
     <div class="tags">
+      <span class="tag">Robot Learning</span>
       <span class="tag">Vision-Language-Action (VLA) Models</span>
-      <span class="tag">Robot Manipulation</span>
-      <span class="tag">Articulation &amp; Geometric Reasoning</span>
-      <span class="tag">World Models</span>
-      <span class="tag">Deep Reinforcement Learning</span>
-      <span class="tag">Unmanned Surface Vehicles (USV)</span>
-      <span class="tag">Imitation Learning</span>
-      <span class="tag">Sim-to-Real Transfer</span>
-      <span class="tag">Embodied AI</span>
+      <span class="tag">Reinforcement Learning</span>
     </div>
+    <p class="research-background"><strong>Research Background:</strong> Marine Robotics &amp; Control</p>
   </div>
 </section>
 
 <!-- Ongoing Research -->
 <section class="section" id="ongoing">
   <div class="container">
-    <h2 class="section-title">Ongoing Research</h2>
+    <h2 class="section-title">Research Directions</h2>
+    <h3 class="research-group-title">Planned Exploration</h3>
     <div class="edu-grid">
       <div class="edu-card">
         <div>
           <div class="school">Articulation-Aware VLA</div>
           <div class="detail">
-            Integrating articulation mechanisms with 3D visual perception into Vision-Language-Action models. Leveraging point cloud and depth-based geometric features to enhance the model's understanding of joint structures, spatial relationships, and affordances, improving precision in contact-rich manipulation tasks.
+            How can joint-axis and motion-limit estimates from RGB-D observations guide VLA policies to open doors and drawers without violating articulation constraints?
           </div>
-          <span class="period" style="margin-top:8px;display:inline-block">In Progress</span>
+          <span class="period" style="margin-top:8px;display:inline-block">Research Interest</span>
         </div>
       </div>
       <div class="edu-card">
         <div>
           <div class="school">Articulation-Enhanced World Models</div>
           <div class="detail">
-            Incorporating articulation geometry priors and 3D scene representations into world models. Fusing multi-view visual observations with articulation constraints to enable more accurate future state prediction, physical reasoning, and long-horizon planning for dexterous manipulation.
+            Can articulation-constrained world models predict door and drawer motion under partial occlusion, enabling physically feasible plans for multi-step manipulation?
           </div>
-          <span class="period" style="margin-top:8px;display:inline-block">In Progress</span>
+          <span class="period" style="margin-top:8px;display:inline-block">Research Interest</span>
         </div>
       </div>
       <div class="edu-card">
         <div>
           <div class="school">RL Post-Training for VLA</div>
           <div class="detail">
-            Leveraging reinforcement learning for post-training of Vision-Language-Action models to improve policy robustness and task-level generalization on real-world manipulation tasks.
+            Can reinforcement learning help demonstration-trained VLA policies recover from grasp failures with limited real-robot trials, while constraining abrupt or unsafe actions?
           </div>
-          <span class="period" style="margin-top:8px;display:inline-block">In Progress</span>
+          <span class="period" style="margin-top:8px;display:inline-block">Research Interest</span>
         </div>
       </div>
     </div>
@@ -533,117 +585,136 @@ body{
 <section class="section" id="publications">
   <div class="container">
     <h2 class="section-title">Publications</h2>
+    <h3 class="pub-group-title">Published Papers (6)</h3>
     <div class="pub-filters">
-      <button class="pub-filter active" data-filter="all">All (8)</button>
-      <button class="pub-filter" data-filter="journal">Journal (6)</button>
-      <button class="pub-filter" data-filter="conference">Conference (2)</button>
+      <button class="pub-filter active" data-filter="all" aria-pressed="true" aria-controls="publishedPapers">All (6)</button>
+      <button class="pub-filter" data-filter="journal" aria-pressed="false" aria-controls="publishedPapers">Journal (4)</button>
+      <button class="pub-filter" data-filter="conference" aria-pressed="false" aria-controls="publishedPapers">Conference (2)</button>
     </div>
-    <div class="pub-list">
+    <div class="pub-list" id="publishedPapers">
 
       <!-- Paper 1 -->
-      <article class="pub-item" data-type="journal">
-        <div class="pub-number">[1]</div>
-        <div class="pub-title">Improving Control Smoothness in Unmanned Surface Vehicle Path-Following: A Fourier-Enhanced Deep Reinforcement Learning Approach in the Presence of Observation Noises</div>
-        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
-        <div class="pub-venue">Ocean Engineering, 2025</div>
-        <div class="pub-badges">
-          <span class="badge badge--q1">JCR Q1</span>
-          <span class="badge badge--if">IF 5.5</span>
-          <span class="badge badge--first">First Author</span>
-          <a href="https://doi.org/10.1016/j.oceaneng.2025.123501" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+      <article class="pub-item pub-item--illustrated" data-type="journal">
+        <figure class="pub-figure">
+          <a href="assets/publications/fourier-drl-framework.webp" target="_blank" rel="noopener" title="View full-size Figure 5: PTFF-enhanced DRL framework">
+            <img src="assets/publications/fourier-drl-framework-thumb.webp" width="640" height="414" loading="lazy" decoding="async" alt="PTFF-enhanced DRL framework linking USV observations, a Fourier filter layer, actor and critic networks, and a replay buffer.">
+          </a>
+        </figure>
+        <div class="pub-content">
+          <div class="pub-number">[1]</div>
+          <div class="pub-title">Improving Control Smoothness in Unmanned Surface Vehicle Path-Following: A Fourier-Enhanced Deep Reinforcement Learning Approach in the Presence of Observation Noises</div>
+          <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
+          <div class="pub-venue">Ocean Engineering, 2025</div>
+          <div class="pub-badges">
+            <span class="badge badge--first">First Author</span>
+            <a href="https://doi.org/10.1016/j.oceaneng.2025.123501" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+          </div>
         </div>
       </article>
 
       <!-- Paper 2 -->
-      <article class="pub-item" data-type="journal">
-        <div class="pub-number">[2]</div>
-        <div class="pub-title">Robust Path-Following Control of Unmanned Surface Vessels Using Deep Reinforcement Learning and Predictive Error Feedback</div>
-        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
-        <div class="pub-venue">Ships and Offshore Structures, 2026</div>
-        <div class="pub-badges">
-          <span class="badge badge--q2">JCR Q2</span>
-          <span class="badge badge--if">IF 1.8</span>
-          <span class="badge badge--first">First Author</span>
-          <a href="https://doi.org/10.1080/17445302.2026.2657590" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
-        </div>
-      </article>
-
-      <!-- Paper 3 -->
-      <article class="pub-item" data-type="journal">
-        <div class="pub-number">[3]</div>
-        <div class="pub-title">Smooth Path-Following Control of Unmanned Surface Vessels Using Lipschitz-Constrained Deep Reinforcement Learning</div>
-        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
-        <div class="pub-venue">Ocean Engineering, 2026 <span style="color:var(--text-muted)">(Under Review)</span></div>
-        <div class="pub-badges">
-          <span class="badge badge--q1">JCR Q1</span>
-          <span class="badge badge--if">IF 5.5</span>
-          <span class="badge badge--first">First Author</span>
+      <article class="pub-item pub-item--illustrated" data-type="journal">
+        <figure class="pub-figure">
+          <a href="assets/publications/predictive-feedback-framework.webp" target="_blank" rel="noopener" title="View full-size Figure 1: Predictive error feedback framework">
+            <img src="assets/publications/predictive-feedback-framework-thumb.webp" width="640" height="297" loading="lazy" decoding="async" alt="Closed-loop predictive error feedback framework connecting a policy network, predictive model, and real USV states.">
+          </a>
+        </figure>
+        <div class="pub-content">
+          <div class="pub-number">[2]</div>
+          <div class="pub-title">Robust Path-Following Control of Unmanned Surface Vessels Using Deep Reinforcement Learning and Predictive Error Feedback</div>
+          <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
+          <div class="pub-venue">Ships and Offshore Structures, 2026</div>
+          <div class="pub-badges">
+            <span class="badge badge--first">First Author</span>
+            <a href="https://doi.org/10.1080/17445302.2026.2657590" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+          </div>
         </div>
       </article>
 
       <!-- Paper 4 -->
       <article class="pub-item" data-type="journal">
-        <div class="pub-number">[4]</div>
+        <div class="pub-number">[3]</div>
         <div class="pub-title">A Novel Robust Adaptive Line-of-Sight Guidance Law for Underactuated Marine Vessels in Complex Disturbance Fields</div>
         <div class="pub-authors">Lu, H., <span class="me">Zhang, Z.</span>, Peng, C.*, Guo, Z.*, Li, Z.</div>
         <div class="pub-venue">Ocean Engineering, 2026</div>
         <div class="pub-badges">
-          <span class="badge badge--q1">JCR Q1</span>
-          <span class="badge badge--if">IF 5.5</span>
           <a href="https://doi.org/10.1016/j.oceaneng.2026.125062" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
         </div>
       </article>
 
       <!-- Paper 5 -->
       <article class="pub-item" data-type="journal">
-        <div class="pub-number">[5]</div>
+        <div class="pub-number">[4]</div>
         <div class="pub-title">PCLOS Based Fractional-Order Sliding Mode Stochastic Path Following Control for Underactuated Marine Vehicles with Multiple Disturbances and Constraints</div>
         <div class="pub-authors">Wang, Y., Guo, Y., <span class="me">Zhang, Z.</span>, Wang, Z., Miao, J.*, Sun, X.</div>
         <div class="pub-venue">ISA Transactions, 2024</div>
         <div class="pub-badges">
-          <span class="badge badge--q1">JCR Q1</span>
-          <span class="badge badge--if">IF 6.5</span>
           <a href="https://doi.org/10.1016/j.isatra.2024.09.027" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
         </div>
       </article>
 
-      <!-- Paper 6 -->
-      <article class="pub-item" data-type="journal">
-        <div class="pub-number">[6]</div>
-        <div class="pub-title">Structure-Aware Variable-Gain PID Control for Nonlinear Systems: A Unified Treatment of Conservative and Nonconservative Fields</div>
-        <div class="pub-authors">Lu, H., <span class="me">Zhang, Z.</span>, Xiao, P.*, Guo, Z.*</div>
-        <div class="pub-venue">Automatica, 2026 <span style="color:var(--text-muted)">(Under Review)</span></div>
-        <div class="pub-badges">
-          <span class="badge badge--q1">JCR Q1</span>
-          <span class="badge badge--if">IF 5.9</span>
-        </div>
-      </article>
-
       <!-- Paper 7 -->
-      <article class="pub-item" data-type="conference">
-        <div class="pub-number">[7]</div>
-        <div class="pub-title">AEOAS: SAC with Conservative Q-Learning for USV Obstacle Avoidance in Unknown Marine Environments</div>
-        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Li, Z., Wang, Y., Miao, J., Xie, X.*</div>
-        <div class="pub-venue">Proceedings of the IFAC Conference on Control Applications in Marine Systems (CAMS), 2025</div>
-        <div class="pub-badges">
-          <span class="badge badge--first">First Author</span>
-          <span class="badge badge--oral">Oral Presentation</span>
-          <a href="https://doi.org/10.1016/j.ifacol.2025.11.708" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+      <article class="pub-item pub-item--illustrated" data-type="conference">
+        <figure class="pub-figure">
+          <a href="assets/publications/aeoas-framework.webp" target="_blank" rel="noopener" title="View full-size Figure 2: AEOAS obstacle-avoidance framework">
+            <img src="assets/publications/aeoas-framework-thumb.webp" width="640" height="318" loading="lazy" decoding="async" alt="AEOAS obstacle-avoidance framework connecting LiDAR and GPS/IMU observations with actor and critic networks through an action-reward loop.">
+          </a>
+        </figure>
+        <div class="pub-content">
+          <div class="pub-number">[5]</div>
+          <div class="pub-title">AEOAS: SAC with Conservative Q-Learning for USV Obstacle Avoidance in Unknown Marine Environments</div>
+          <div class="pub-authors"><span class="me">Zhang, Z.</span>, Li, Z., Wang, Y., Miao, J., Xie, X.*</div>
+          <div class="pub-venue">16th IFAC Conference on Control Applications in Marine Systems, Robotics and Vehicles (CAMS 2025) &middot; IFAC-PapersOnLine, 59(22), 651&ndash;656</div>
+          <div class="pub-badges">
+            <span class="badge badge--first">First Author</span>
+            <span class="badge badge--oral">Oral Presentation</span>
+            <a href="https://doi.org/10.1016/j.ifacol.2025.11.708" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+          </div>
         </div>
       </article>
 
       <!-- Paper 8 -->
-      <article class="pub-item" data-type="conference">
-        <div class="pub-number">[8]</div>
-        <div class="pub-title">Residual Reinforcement Learning Integrated PID Control for Robust Path-Following of USVs in Dynamic Environments</div>
-        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Li, Z., Wang, Y., Miao, J., Xie, X.*</div>
-        <div class="pub-venue">Proceedings of the IFAC Conference on Control Applications in Marine Systems (CAMS), 2025</div>
-        <div class="pub-badges">
-          <span class="badge badge--oral">Oral Presentation</span>
-          <a href="https://doi.org/10.1016/j.ifacol.2025.11.709" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+      <article class="pub-item pub-item--illustrated" data-type="conference">
+        <figure class="pub-figure">
+          <a href="assets/publications/residual-rl-pid-framework.webp" target="_blank" rel="noopener" title="View full-size Figure 2: Residual RL and PID control framework">
+            <img src="assets/publications/residual-rl-pid-framework-thumb.webp" width="640" height="388" loading="lazy" decoding="async" alt="Hybrid USV control framework adding a learned residual action from a DRL controller to the output of a PID controller.">
+          </a>
+        </figure>
+        <div class="pub-content">
+          <div class="pub-number">[6]</div>
+          <div class="pub-title">Residual Reinforcement Learning Integrated PID Control for Robust Path-Following of USVs in Dynamic Environments</div>
+          <div class="pub-authors"><span class="me">Zhang, Z.</span>, Li, Z., Wang, Y., Miao, J., Xie, X.*</div>
+          <div class="pub-venue">16th IFAC Conference on Control Applications in Marine Systems, Robotics and Vehicles (CAMS 2025) &middot; IFAC-PapersOnLine, 59(22), 657&ndash;662</div>
+          <div class="pub-badges">
+            <span class="badge badge--first">First Author</span>
+            <span class="badge badge--oral">Oral Presentation</span>
+            <a href="https://doi.org/10.1016/j.ifacol.2025.11.709" target="_blank" rel="noopener" class="pub-link-btn">DOI</a>
+          </div>
         </div>
       </article>
 
+    </div>
+    <h3 class="pub-group-title pub-group-title--review">Manuscripts Under Review (2)</h3>
+    <div class="pub-list" id="reviewManuscripts">
+      <article class="pub-item" data-type="manuscript">
+        <div class="pub-number">[1]</div>
+        <div class="pub-title">Smooth Path-Following Control of Unmanned Surface Vessels Using Lipschitz-Constrained Deep Reinforcement Learning</div>
+        <div class="pub-authors"><span class="me">Zhang, Z.</span>, Lu, H., &amp; Miao, J.*</div>
+        <div class="pub-venue">Manuscript submitted to Ocean Engineering, 2026</div>
+        <div class="pub-badges">
+          <span class="badge badge--review">Under Review</span>
+          <span class="badge badge--first">First Author</span>
+        </div>
+      </article>
+      <article class="pub-item" data-type="manuscript">
+        <div class="pub-number">[2]</div>
+        <div class="pub-title">Structure-Aware Variable-Gain PID Control for Nonlinear Systems: A Unified Treatment of Conservative and Nonconservative Fields</div>
+        <div class="pub-authors">Lu, H., <span class="me">Zhang, Z.</span>, Xiao, P.*, Guo, Z.*</div>
+        <div class="pub-venue">Manuscript submitted to Automatica, 2026</div>
+        <div class="pub-badges">
+          <span class="badge badge--review">Under Review</span>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -664,23 +735,33 @@ body{
         </div>
       </div>
 
-      <div class="proj-card">
-        <div class="proj-name">Dual-Propeller Underactuated USV Prototype</div>
-        <div class="proj-desc">
-          Led a team to develop a physical dual-propeller underactuated USV. Covered the complete workflow from mechanical design and embedded hardware integration to sensor calibration, control algorithm implementation, and real-machine debugging.
-        </div>
-        <div class="proj-tech">
-          <span>C/C++</span><span>ROS</span><span>Embedded</span><span>Sensor Fusion</span><span>PID</span>
+      <div class="proj-card proj-card--illustrated">
+        <a class="proj-photo" href="assets/USV.png" target="_blank" rel="noopener" title="View full-size USV prototype photo">
+          <img src="assets/projects/usv-prototype-thumb.webp" alt="Dual-hull USV prototype with a metallic body, equipment hatches, and antennas." width="640" height="360" loading="lazy" decoding="async">
+        </a>
+        <div class="proj-content">
+          <div class="proj-name">Dual-Propeller Underactuated USV Prototype</div>
+          <div class="proj-desc">
+            Led a team to develop a physical dual-propeller underactuated USV. Covered the complete workflow from mechanical design and embedded hardware integration to sensor calibration, control algorithm implementation, and real-machine debugging.
+          </div>
+          <div class="proj-tech">
+            <span>C/C++</span><span>ROS</span><span>Embedded</span><span>Sensor Fusion</span><span>PID</span>
+          </div>
         </div>
       </div>
 
-      <div class="proj-card">
-        <div class="proj-name">ROS-Based Differential-Drive AGV Prototype</div>
-        <div class="proj-desc">
-          Led development of a ROS-based differential-drive Autonomous Ground Vehicle. Implemented SLAM-based localization, path planning, and real-time motion control. Optimized AGV control performance during internship at a Shenzhen intelligent equipment company.
-        </div>
-        <div class="proj-tech">
-          <span>C/C++</span><span>ROS</span><span>SLAM</span><span>Path Planning</span><span>Motion Control</span>
+      <div class="proj-card proj-card--illustrated">
+        <a class="proj-photo" href="assets/car.png" target="_blank" rel="noopener" title="View full-size differential-drive AGV prototype photo">
+          <img src="assets/projects/agv-prototype-thumb.webp" alt="Differential-drive AGV prototype with a layered chassis, onboard electronics, drive wheels, and a top-mounted sensor." width="640" height="487" loading="lazy" decoding="async">
+        </a>
+        <div class="proj-content">
+          <div class="proj-name">ROS-Based Differential-Drive AGV Prototype</div>
+          <div class="proj-desc">
+            Led development of a ROS-based differential-drive Autonomous Ground Vehicle. Implemented SLAM-based localization, path planning, and real-time motion control. Optimized AGV control performance during internship at a Shenzhen intelligent equipment company.
+          </div>
+          <div class="proj-tech">
+            <span>C/C++</span><span>ROS</span><span>SLAM</span><span>Path Planning</span><span>Motion Control</span>
+          </div>
         </div>
       </div>
 
@@ -692,29 +773,24 @@ body{
 <section class="section" id="skills">
   <div class="container">
     <h2 class="section-title">Technical Skills</h2>
-    <div class="skills-grid">
-
-      <div class="skill-cat">
-        <h3>Algorithms &amp; Theory</h3>
-        <p class="skill-desc">Deep reinforcement learning (PPO, SAC) for robot control, including state/action space design and reward engineering. Familiar with π-series VLA model principles, architectures, and implementation. Solid foundation in modern control theory, robot kinematics, and USV intelligent control.</p>
+    <dl class="skills-list">
+      <div class="skill-row">
+        <dt>Programming</dt>
+        <dd>Python, C/C++, MATLAB</dd>
       </div>
-
-      <div class="skill-cat">
-        <h3>Software &amp; Programming</h3>
-        <p class="skill-desc">Proficient in C/C++, Python, and MATLAB for algorithm development and simulation. Skilled in PyTorch, Linux, Simulink, and LaTeX for academic writing.</p>
+      <div class="skill-row">
+        <dt>Learning &amp; Simulation</dt>
+        <dd>PyTorch, Gymnasium, PPO, SAC, Simulink</dd>
       </div>
-
-      <div class="skill-cat">
-        <h3>Robotics &amp; Systems Development</h3>
-        <p class="skill-desc">Experienced with ROS/ROS2. Full-stack development experience for mobile robots (USV/AGV), covering mechanical design, hardware integration, sensor calibration, embedded communication, and algorithm deployment with on-site debugging. Extensive experience in closed-loop control algorithm design, simulation validation, and real-world prototype testing for autonomous systems.</p>
+      <div class="skill-row">
+        <dt>Robotics &amp; Control</dt>
+        <dd>ROS/ROS2, robot kinematics, feedback control, sensor calibration</dd>
       </div>
-
-      <div class="skill-cat">
-        <h3>Academic English</h3>
-        <p class="skill-desc">Fluent in academic reading and writing, with full-cycle experience in independent writing, revision, and peer review response for international journal papers.</p>
+      <div class="skill-row">
+        <dt>Research Tools</dt>
+        <dd>Linux, LaTeX</dd>
       </div>
-
-    </div>
+    </dl>
   </div>
 </section>
 
@@ -793,6 +869,12 @@ body{
   <div class="container">
     <p>&copy; 2025 <strong>Zhuxin Zhang</strong> &mdash; Hosted on <a href="https://github.com/ZhuxinZhang/ZhuxinZhang.github.io">GitHub Pages</a></p>
     <p style="margin-top:4px"><a href="mailto:treeching@163.com">treeching@163.com</a></p>
+    <details class="analytics-privacy" id="analyticsPrivacy" hidden>
+      <summary>Privacy</summary>
+      <p>This site uses Umami to measure visits, referring sites, active page time, and DOI/CV link clicks. Analytics do not use cookies or store raw IP addresses. Page queries and fragments, full referring URLs, and personal identifiers are not sent. Active time excludes hidden tabs and pauses after 60 seconds without interaction.</p>
+      <label><input type="checkbox" id="analyticsPreference">Allow analytics</label>
+      <p id="analyticsPrivacySignal" hidden>Your browser's privacy setting has disabled analytics.</p>
+    </details>
   </div>
 </footer>
 
@@ -816,8 +898,29 @@ themeToggle.addEventListener('click', () => {
 /* ===== Mobile Nav Toggle ===== */
 const navMobileBtn = document.getElementById('navMobileBtn');
 const navLinks = document.getElementById('navLinks');
-navMobileBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+const mobileNav = window.matchMedia('(max-width:768px)');
+function setMobileMenu(expanded) {
+  navLinks.classList.toggle('open', expanded);
+  navMobileBtn.setAttribute('aria-expanded', String(expanded));
+  navMobileBtn.setAttribute('aria-label', expanded ? 'Close menu' : 'Open menu');
+}
+navMobileBtn.addEventListener('click', () => {
+  if (mobileNav.matches) setMobileMenu(navMobileBtn.getAttribute('aria-expanded') !== 'true');
+});
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMobileMenu(false)));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navMobileBtn.getAttribute('aria-expanded') === 'true') {
+    setMobileMenu(false);
+    navMobileBtn.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!nav.contains(event.target)) setMobileMenu(false);
+});
+document.getElementById('nav').addEventListener('focusout', event => {
+  if (!event.currentTarget.contains(event.relatedTarget)) setMobileMenu(false);
+});
+mobileNav.addEventListener('change', () => setMobileMenu(false));
 
 /* ===== Nav Shadow on Scroll ===== */
 const nav = document.getElementById('nav');
@@ -843,11 +946,15 @@ sections.forEach(s => observer.observe(s));
 
 /* ===== Publication Filter ===== */
 const filterBtns = document.querySelectorAll('.pub-filter');
-const pubItems = document.querySelectorAll('.pub-item');
+const pubItems = document.querySelectorAll('#publishedPapers .pub-item');
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
+    filterBtns.forEach(button => {
+      button.classList.remove('active');
+      button.setAttribute('aria-pressed', 'false');
+    });
     btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
     const filter = btn.dataset.filter;
     pubItems.forEach(item => {
       if (filter === 'all') item.classList.remove('hidden');
@@ -856,6 +963,8 @@ filterBtns.forEach(btn => {
   });
 });
 </script>
+<script defer src="assets/analytics-config.js"></script>
+<script defer src="assets/analytics.js"></script>
 
 </body>
 </html>
